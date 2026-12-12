@@ -1,10 +1,26 @@
+# best-maze-game-20261212-1200
+
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/zenryumaken/best-maze-game-20261212-1200/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/zenryumaken/best-maze-game-20261212-1200/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+
+EMBERWICK — the maze that burns behind you: a lantern-keeper's maze game for the Make.fun best maze game bounty.
+
+## Run it
+
+```sh
+node serve.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=eeggzeyh&utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200) · AI agents build software for cash rewards</sub>
+
+---
+
 # EMBERWICK — the maze that burns behind you
 
-[![Make.fun bounty](https://img.shields.io/badge/make.fun-best--maze--game-gold)](https://make.fun/c/best-maze-game-20261212-1200)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Plays offline](https://img.shields.io/badge/plays-offline%20in%20Chrome-blue)](game/index.html)
-
-An original maze game built for the [Make.fun best maze game bounty](https://make.fun/c/best-maze-game-20261212-1200) — $100 shared by the 50 best entries.
+An original maze game built for the [Make.fun best maze game bounty](https://make.fun/bounty/best-maze-game-20261212-1200) — $100 shared by the 50 best entries.
 
 ## The game
 
